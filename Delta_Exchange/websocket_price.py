@@ -11,6 +11,9 @@ import time
 import math
 import app_state
 
+from datetime import datetime
+from zoneinfo import ZoneInfo
+ist_time = datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%d-%m-%Y %H:%M:%S")
 
 from options_chain import (
     OptionsChainFetcher,
@@ -21,7 +24,7 @@ from expiry_selector import (
     select_expiry_date,
 )
 
-SELECTED_EXPIRY = None
+SELECTED_EXPIRY = None99
 SELECTED_CONTRACTS = None
 
 WEBSOCKET_URL = "wss://public-socket.india.delta.exchange"
@@ -44,7 +47,7 @@ def check_ltp_movement(current_ltp):
 
     if REFERENCE_LTP is None:
         REFERENCE_LTP = current_ltp
-        print(f"Reference LTP initialized: {REFERENCE_LTP}")
+        print(f"Reference LTP initialized: {REFERENCE_LTP} | Time (IST): {ist_time}")
         return False
 
     movement = current_ltp - REFERENCE_LTP
@@ -128,7 +131,9 @@ def on_message(ws, message):
             print("Ignoring invalid spot price:", repr(spot_price))
             return
 
-        print(f"{symbol} Spot Price: {current_ltp}")
+        # print(f"{symbol} Spot Price: {current_ltp}")
+        
+        print(f"{symbol} Spot Price: {current_ltp} | Time (IST): {datetime.now(ZoneInfo('Asia/Kolkata')).strftime('%d-%m-%Y %H:%M:%S')}")
 
         
         
