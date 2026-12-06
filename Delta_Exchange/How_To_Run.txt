@@ -1,0 +1,7 @@
+
+To run the file Put_Buy.py
+
+export LIVE_TRADING=true
+
+
+/root/Delta_Exchange_Bot/venv/bin/python /root/Delta_Exchange_Bot/Delta_Exchange/Put_Buy.py

@@ -11,3 +11,63 @@ __pycache__/
 !.env.example
 Delta_Exchange/credentials.crs
 Delta_Exchange/credentials.crs
+
+# Virtual environments
+venv/
+.venv/
+
+# Runtime data and logs
+**/data/
+**/logs/
+*.log
+
+# Backups and temporary files
+*.backup
+*.bak
+*.recovery_backup
+*~
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/credentials.crs
+
+# Runtime data and logs
+**/data/
+**/logs/
+*.log
+
+# Backups and temporary files
+*.backup
+*.bak
+*.recovery_backup
+*~
+**/temp.py
+
+# Python virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/credentials.crs
+
+# Runtime data and logs
+**/data/
+**/logs/
+*.log
+
+# Backups and temporary files
+*.backup
+*.bak
+*.recovery_backup
+*~
+**/temp.py
+Guardian/.env.example.bak
